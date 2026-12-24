@@ -19,7 +19,7 @@ flowchart LR
     E --> F[Amazon ECR]
     F --> G[Ubuntu EC2]
     G --> H[Docker Container]
-    H --> I[Hello World Output]
+    H --> I[Hello World Output] ```
 
 ## Technologies Used
 
