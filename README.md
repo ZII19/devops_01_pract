@@ -80,7 +80,12 @@ The container exited with status code `0`, confirming successful execution.
 
 ## Project Outcome
 
-Successfully implemented an automated Java Maven and Docker CI pipeline using GitHub Actions and AWS ECR, followed by manual deployment and execution on an AWS EC2 instance.
+- Successfully built and packaged the Java application using Maven.
+- Automated Docker image creation and publishing to Amazon ECR using GitHub Actions.
+- Configured secure AWS authentication using GitHub OIDC and IAM roles.
+- Successfully pulled and executed the Docker image on an Ubuntu EC2 instance.
+- Verified successful application execution with `Hello World!` output.
+- EC2 deployment was performed manually; CI build and ECR image publishing were automated.
 
 **Note:** CI image publishing is automated. EC2 deployment is currently a manual process and can be automated in a future enhancement.
 
