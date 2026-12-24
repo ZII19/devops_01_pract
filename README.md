@@ -10,6 +10,7 @@ The Docker image is then pulled manually onto an AWS EC2 Ubuntu instance and exe
 
 GitHub Repository → GitHub Actions → Maven Build → Docker Build → AWS ECR → AWS EC2 → Docker Container
 
+```mermaid
 flowchart LR
     A[Developer] --> B[GitHub Repository]
     B --> C[GitHub Actions]
