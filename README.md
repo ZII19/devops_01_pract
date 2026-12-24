@@ -10,6 +10,16 @@ The Docker image is then pulled manually onto an AWS EC2 Ubuntu instance and exe
 
 GitHub Repository → GitHub Actions → Maven Build → Docker Build → AWS ECR → AWS EC2 → Docker Container
 
+flowchart LR
+    A[Developer] --> B[GitHub Repository]
+    B --> C[GitHub Actions]
+    C --> D[Maven Build]
+    D --> E[Docker Build]
+    E --> F[Amazon ECR]
+    F --> G[Ubuntu EC2]
+    G --> H[Docker Container]
+    H --> I[Hello World Output]
+
 ## Technologies Used
 
 - Java 8
